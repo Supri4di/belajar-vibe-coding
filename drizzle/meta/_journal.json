@@ -15,6 +15,13 @@
       "when": 1782018833000,
       "tag": "0001_stale_rhino",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1782041029204,
+      "tag": "0002_happy_blue_shield",
+      "breakpoints": true
     }
   ]
 }
